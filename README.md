@@ -91,7 +91,7 @@
 
 <!--STREAK_START-->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/streak_chart.svg?v=bd215fbe" width="480" alt="Streak: 2 days current, 12 days longest" />
+  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/streak_chart.svg?v=98a45c32" width="480" alt="Streak: 2 days current, 12 days longest" />
 </p>
 <!--STREAK_END-->
 
