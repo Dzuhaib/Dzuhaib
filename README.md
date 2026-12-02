@@ -84,21 +84,21 @@
 
 <!--GH_STATS_START-->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/stats_chart.svg?v=2da7e625" width="49%" alt="GitHub stats" />
+  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/stats_chart.svg?v=ad0e1fdc" width="49%" alt="GitHub stats" />
   <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/languages_chart.svg?v=573c3284" width="49%" alt="Top languages by repo" />
 </p>
 <!--GH_STATS_END-->
 
 <!--STREAK_START-->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/streak_chart.svg?v=029dcfcb" width="480" alt="Streak: 0 days current, 12 days longest" />
+  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/streak_chart.svg?v=c79e938d" width="480" alt="Streak: 1 days current, 12 days longest" />
 </p>
 <!--STREAK_END-->
 
 <!--PR_STATS_START-->
 <h3 align="center">🔀 Pull Requests</h3>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/pr_chart.svg?v=66efbf63" width="480" alt="Pull requests: 4 approved, 4 merged, 10 open" />
+  <img src="https://raw.githubusercontent.com/Dzuhaib/Dzuhaib/main/assets/pr_chart.svg?v=02f1b84f" width="480" alt="Pull requests: 4 approved, 4 merged, 4 open" />
 </p>
 <p align="center"><sub>Pull requests sent to</sub></p>
 <p align="center">
